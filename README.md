@@ -4,7 +4,8 @@
 
 I'm a software engineer who loves games, so I'm building a collection of tiny, whimsical pixel games where the mechanic is a real engineering idea. You learn the concept by playing it, then laugh because it's also your Monday.
 
-<!-- Add a screenshot or GIF here: drag an image into the editor -->
+<img width="1130" height="679" alt="garbage collector 1" src="https://github.com/user-attachments/assets/37f12231-e377-4a13-ba0c-624933d7a314" />
+
 
 ## Why I built this
 
