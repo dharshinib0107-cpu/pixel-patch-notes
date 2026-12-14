@@ -2,7 +2,6 @@
 
 Tiny whimsical pixel games where the core mechanic is a real software-engineering idea.
 
-Inspired by the way Gazi Jarin's portfolio turns a concept (Portal's portals, genetic algorithms, collaborative storytelling) into something you can play. See [docs/INSPIRATION.md](docs/INSPIRATION.md) for the analysis and [docs/GAME_IDEAS.md](docs/GAME_IDEAS.md) for the roadmap.
 
 ## Games
 
