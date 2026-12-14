@@ -53,9 +53,6 @@ node --test tests/levels.test.js
 - Build Merge Conflict Meadow
 - Design more levels and add sound
 
-## How I built it
-
-I built this with help from an AI assistant (Claude) and am working through the code to extend it myself.
 
 ## Author
 
