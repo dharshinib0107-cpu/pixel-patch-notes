@@ -57,7 +57,7 @@ node --test tests/levels.test.js
 
 ## Author
 
-Dharshini B · [LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/dharshinib0107-cpu)
+Dharshini B · [LinkedIn](https://www.linkedin.com/in/dharshini-b-014614381/) · [GitHub](https://github.com/dharshinib0107-cpu)
 
 ## License
 
